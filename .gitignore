@@ -1,0 +1,10 @@
+# Ignorar credenciales y entorno
+google_credentials.json
+.env
+.DS_Store
+
+# Ignorar carpetas de python y logs
+__pycache__/
+*.pyc
+logs/
+venv/
